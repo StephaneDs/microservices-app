@@ -12,9 +12,9 @@ istio:
 
 ingress:
     annotations:
-        kubernetes.io/ingress.class: nginx
+        kubernetes.io/ingress.class: traefik
     labels: {}
-    host: ''
+    host: "sockshop.local"
     tlsSecretName: ''
 
 cartsdb:
